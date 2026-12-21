@@ -1718,96 +1718,85 @@ aside .bn{color:#fff!important}aside .bs{color:rgba(255,255,255,.8)!important}
  decorate();
 })();
 </script>
-<style id="ronda-professional">
-#app .rd{--nav:#092d51;--sea:#006c91;--muted:#637a90;--outline:#dce7f0;color:#17324e;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-size:14px}
-#app .rd h2{font-family:'Bricolage Grotesque',sans-serif;font-size:19px;color:var(--nav);margin:0}#app .rd h2:before{display:none}
-#app .rd-hero{background:linear-gradient(115deg,#082e53,#085785 74%,#0787a2);border-radius:22px;padding:25px 29px;position:relative;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:12px;overflow:hidden}
-#app .rd-hero:after{content:'';position:absolute;right:-100px;top:-125px;width:260px;height:260px;border:45px solid #ffffff12;border-radius:50%;pointer-events:none}
-#app .rd-hero .ey{color:#ffe5a7;letter-spacing:.15em;font-size:11px;font-weight:800;display:block;margin-bottom:8px}#app .rd-hero p{max-width:580px;margin:0;color:#e7f5fc;font-size:14px;line-height:1.6}
-#app .rd-icon{font-size:34px;display:grid;place-items:center;width:66px;height:66px;flex:none;background:#ffffff1e;border:1px solid #ffffff38;border-radius:20px;z-index:1}
-#app .rd-toolbar{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0 12px}
-#app .rd-toolbar strong{font-size:16px;color:var(--nav)}#app .rd-toolbar small{font-size:12px;color:var(--muted);font-weight:700}
-#app .rd-buttons{display:flex;gap:7px;flex-wrap:wrap}
-#app .rd-button{min-height:38px!important;background:#fff!important;border:1px solid #cfdeeb!important;border-radius:11px!important;padding:8px 12px!important;color:#095a87!important;font-size:12px!important;font-weight:800!important;cursor:pointer;box-shadow:none!important}
-#app .rd-button.pri{background:linear-gradient(110deg,#075c99,#057e9e)!important;color:white!important;border-color:#057e9e!important}
-#app .rd-button:disabled{opacity:.5;cursor:default}#app .rd-button.danger{color:#a44b39!important;border-color:#f0c8c0!important;padding:6px 9px!important;min-height:33px!important}
-#app .rd-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
-#app .rd-day{border:1px solid var(--outline);padding:12px 3px;border-radius:14px;background:#fff;text-align:center;min-width:0}
-#app .rd-day.now{border:2px solid #0083b8;background:#ebf8ff}#app .rd-day label{display:block;font-size:11px;letter-spacing:.04em;font-weight:800;color:var(--muted)}#app .rd-day b{display:block;font:800 28px/1.55 'Bricolage Grotesque',sans-serif;color:var(--nav)}#app .rd-day small{font-size:10px;font-weight:700;color:var(--muted)}
-#app .rd-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 18px}
-#app .rd-stat{padding:16px;background:#fff;border:1px solid var(--outline);border-radius:15px;min-width:0}
-#app .rd-stat small{font-size:12px;color:var(--muted);font-weight:700;display:block}#app .rd-stat strong{font:800 26px/1.35 'Bricolage Grotesque',sans-serif;color:var(--nav);display:block}
-#app .rd-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:14px;align-items:start}#app .rd-card{background:#fff;border:1px solid var(--outline);border-radius:18px;padding:20px;box-shadow:0 9px 25px -25px #093251}
-#app .rd-secondary{font-size:12px;color:var(--muted);margin:5px 0 15px;line-height:1.55}#app .rd-lbl{display:block;font-size:12px;color:var(--nav);font-weight:800;margin:10px 0 6px}
-#app .rd select{width:100%;border:1px solid #d7e5f0;background:#f7fbfe;min-height:43px;border-radius:10px;color:var(--nav);font-size:13px;font-weight:700}
-#app .rd-list{border:1px solid #e5edf4;border-radius:12px;margin:14px 0;overflow:hidden}
-#app .rd-entry{display:flex;align-items:center;gap:9px;border-bottom:1px solid #e9eff5;padding:10px 12px}#app .rd-entry:last-child{border:0}
-#app .rd-avatar{flex:none;width:35px;height:35px;display:grid;place-items:center;background:#eaf3fb;color:#116594;font-size:12px;font-weight:800;border-radius:11px}
-#app .rd-name{flex:1;min-width:0;font-size:12px;font-weight:800;overflow-wrap:anywhere}#app .rd-status{border-radius:99px;font-size:10px;font-weight:800;padding:5px 8px;color:#8e5b00;background:#fff2d3;white-space:nowrap}
-#app .rd-status.ok{color:#087443;background:#def5e7}#app .rd-empty{padding:28px 10px;text-align:center;font-size:13px;color:var(--muted)}
-#app .rd-flex{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}#app .rd-flex select{flex:1;min-width:110px}
-#app .rd-identity{padding:13px;background:#f0f8fe;border:1px solid #d4e7f6;border-radius:12px;color:var(--nav);font-weight:800}
-#app .rd-msg{min-height:18px;color:#085f81;font-size:12px;font-weight:700;margin-top:12px;overflow-wrap:anywhere}
-#app .rd-warn{padding:12px;margin:12px 0;border-radius:11px;border:1px solid #f2dba9;background:#fff8e9;color:#895b19;font-size:12px}
-#app .rd button:focus-visible,#app .rd select:focus-visible{outline:3px solid #edb94a;outline-offset:2px}
-@media(max-width:800px){#app .rd-grid{grid-template-columns:1fr}}
-@media(max-width:640px){nav button{font-size:9px!important;padding:8px 1px!important;gap:2px!important}nav button svg{width:18px;height:18px}#app .rd-hero{padding:18px;border-radius:16px}#app .rd-hero p{font-size:12px}#app .rd-icon{width:45px;height:45px;font-size:24px;border-radius:15px}#app .rd-week{gap:3px}#app .rd-day{padding:9px 1px;border-radius:9px}#app .rd-day label{font-size:9px}#app .rd-day b{font-size:19px}#app .rd-day small{font-size:8px}#app .rd-stats{gap:6px}#app .rd-stat{padding:11px 8px}#app .rd-stat small{font-size:10px}#app .rd-stat strong{font-size:20px}#app .rd-card{padding:15px}#app .rd-buttons{width:100%;display:grid;grid-template-columns:repeat(3,1fr)}#app .rd-button{padding:7px 5px!important;font-size:11px!important}#app .rd-entry{gap:5px;padding:9px 6px}#app .rd-avatar{width:28px;height:28px}#app .rd-name{font-size:11px}#app .rd-status{font-size:9px;padding:4px 5px}}
-@media print{#app .rd-buttons,#app .rd-flex,#app .rd-entry button{display:none!important}}
+<style id="ronda-styles">
+#app .ronda{color:#18324f;font:500 14px/1.6 'Plus Jakarta Sans',sans-serif;--navy:#0a2b51;--blue:#096b9d;--muted:#647b91;--line:#dce7f2}
+#app .ronda h2{font:800 18px 'Bricolage Grotesque',sans-serif;margin:0 0 4px;color:var(--navy)}#app .ronda h2:before{display:none}
+#app .ronda-hero{padding:23px 26px;border-radius:19px;background:linear-gradient(120deg,#082e53,#066d96);color:white;position:relative;overflow:hidden}
+#app .ronda-hero:after{content:'';position:absolute;width:230px;height:230px;border:44px solid #ffffff12;border-radius:50%;right:-100px;top:-130px;pointer-events:none}
+#app .ronda-hero b{font-size:11px;letter-spacing:.15em;color:#ffdb8c}#app .ronda-hero p{max-width:600px;margin:7px 0 0;color:#dceefa;font-size:13px}
+#app .ronda-top{display:flex;flex-wrap:wrap;gap:9px;align-items:center;justify-content:space-between;margin:18px 0 12px}#app .ronda-top strong{color:var(--navy)}
+#app .ronda-btn{border-radius:9px!important;border:1px solid #cbdde9!important;background:#fff!important;color:#095a87!important;font-size:12px!important;font-weight:800!important;padding:8px 11px!important;box-shadow:none!important;cursor:pointer;min-height:36px!important}
+#app .ronda-btn.primary{background:#00639a!important;color:white!important;border-color:#00639a!important}#app .ronda-btn.danger{background:#fff3f1!important;color:#aa3b33!important;border-color:#f0c8c4!important}
+#app .ronda-btn:disabled{opacity:.5;cursor:default}
+#app .ronda-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}#app .ronda-day{min-width:0;background:white;border:1px solid var(--line);border-radius:13px;padding:12px 5px;text-align:center}
+#app .ronda-day.current{background:#eaf7ff;border:2px solid #067eae}#app .ronda-day span{display:block;font-size:11px;color:var(--muted);font-weight:800}#app .ronda-day b{display:block;font:800 26px/1.55 'Bricolage Grotesque',sans-serif;color:var(--navy)}#app .ronda-day small{font-size:10px;font-weight:700;color:var(--muted)}
+#app .ronda-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:14px 0 18px}
+#app .ronda-stat{min-width:0;padding:15px;background:white;border:1px solid var(--line);border-radius:15px}#app .ronda-stat small{font-size:12px;font-weight:700;color:var(--muted);display:block}#app .ronda-stat strong{font:800 25px 'Bricolage Grotesque',sans-serif;color:var(--navy)}
+#app .ronda-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;align-items:start}#app .ronda-panel{border-radius:17px;background:white;border:1px solid var(--line);padding:18px;min-width:0}
+#app .ronda-note{font-size:12px;color:var(--muted);margin:4px 0 16px}#app .ronda-field{font-size:12px;color:var(--navy);font-weight:800;display:block;margin:12px 0 7px}
+#app .ronda select{width:100%;border:1px solid #d7e5f0;background:#f7fbfe;min-height:42px;font-size:13px;color:var(--navy);font-weight:700}
+#app .ronda-rows{border:1px solid #e5edf4;border-radius:12px;overflow:hidden;margin:14px 0}
+#app .ronda-row{display:flex;align-items:center;gap:8px;padding:9px 10px;border-bottom:1px solid #e8eef6;flex-wrap:wrap}#app .ronda-row:last-child{border-bottom:0}
+#app .ronda-avatar{flex:none;width:34px;height:34px;background:#eaf2fb;color:#096393;display:grid;place-items:center;border-radius:10px;font-weight:800;font-size:11px}
+#app .ronda-person{flex:1;min-width:105px;font-weight:800;font-size:12px;overflow-wrap:anywhere}#app .ronda-badge{white-space:nowrap;border-radius:99px;padding:4px 9px;background:#fff3d6;color:#865b10;font-size:10px;font-weight:800}
+#app .ronda-badge.ok{background:#dff5e9;color:#086b3e}#app .ronda-actions{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:12px 0}#app .ronda-actions select{flex:1;min-width:120px}
+#app .ronda-warn{margin:12px 0;border:1px solid #f2ddb1;background:#fff8e9;color:#855613;border-radius:11px;padding:12px;font-size:12px}
+#app .ronda-personal{background:#eef7ff;border:1px solid #d1e7f8;padding:14px;border-radius:12px;font-weight:800;color:var(--navy)}#app .ronda-result{font-size:12px;color:#006882;font-weight:700;min-height:18px;overflow-wrap:anywhere}
+@media(max-width:780px){#app .ronda-grid{grid-template-columns:1fr}}
+@media(max-width:640px){nav button{font-size:9px!important;padding:8px 1px!important;gap:2px!important}nav button svg{width:18px;height:18px}#app .ronda-week{gap:3px}#app .ronda-day{padding:9px 2px;border-radius:9px}#app .ronda-day span{font-size:9px}#app .ronda-day b{font-size:19px}#app .ronda-day small{font-size:8px}#app .ronda-stats{gap:6px}#app .ronda-stat{padding:10px 7px}#app .ronda-stat small{font-size:10px}#app .ronda-stat strong{font-size:19px}#app .ronda-panel{padding:13px}#app .ronda-row{padding:8px 6px;gap:5px}#app .ronda-person{min-width:65px;font-size:11px}#app .ronda-avatar{width:27px;height:27px}#app .ronda-badge{font-size:9px;padding:4px 5px}#app .ronda-btn{font-size:10px!important;padding:7px 8px!important}}
+@media print{#app .ronda-actions,#app .ronda-row button,#app .ronda-top button{display:none!important}}
 </style>
 <script id="ronda-app">
-var rd={week:0,day:1,roster:[],presence:[],loaded:false,fetching:false,busy:false,error:''};
-var rdNames=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
-function rdNow(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jakarta'}))}
-function rdIso(v){return v.getFullYear()+'-'+('0'+(v.getMonth()+1)).slice(-2)+'-'+('0'+v.getDate()).slice(-2)}
-function rdDow(){return (rdNow().getDay()+6)%7+1}
-function rdMonday(){var d=rdNow();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7)+7*rd.week);return d}
-function rdDt(i){var d=rdMonday();d.setDate(d.getDate()+i);return rdIso(d)}
-function rdGroup(i){return rd.roster.filter(function(x){return x.hari===i})}
-function rdWho(i){return IW[i]?IW[i][0].replace(/\*+$/,''):'Warga '+i}
-function rdAtt(t,i){return rd.presence.find(function(x){return x.tanggal===t&&x.warga_idx===i})}
-function rdClock(v){return new Date(v).toLocaleTimeString('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit'})+' WIB'}
+var ronda={week:0,day:1,roster:[],presence:[],loaded:false,fetching:false,busy:false,error:''},RDAY=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu','Minggu'];
+function rNow(){return new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Jakarta'}))}
+function rIso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function rDay(){return (rNow().getDay()+6)%7+1}
+function rDate(i){var d=rNow();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7)+ronda.week*7+i);return rIso(d)}
+function rRoster(day){return ronda.roster.filter(function(x){return x.hari===day})}
+function rName(i){return IW[i]?IW[i][0].replace(/\*+$/,''):'Warga '+i}
+function rPresent(t,i){return ronda.presence.find(function(x){return x.tanggal===t&&x.warga_idx===i})}
+function rTime(t){return new Date(t).toLocaleTimeString('id-ID',{timeZone:'Asia/Jakarta',hour:'2-digit',minute:'2-digit'})+' WIB'}
 function viewRonda(){
- var day=rdDow(),today=rdIso(rdNow()),admin=ROLE==='admin',mine=ROLE==='warga'&&WID>=0;
- var assigned=rdNames.reduce(function(n,d,i){return n+rdGroup(i+1).length},0),count=rd.presence.length;
- var h='<div class="rd">'+ph('Pengelolaan jadwal ronda Perum Griya Mulya')+
- '<section class="rd-hero"><div><span class="ey">● SISTEM KEAMANAN LINGKUNGAN</span><p>Pantau jadwal piket, catat kehadiran, dan kelola kegiatan ronda Perum Griya Mulya.</p></div><span class="rd-icon" aria-hidden="true">◉</span></section>'+
- '<div class="rd-toolbar"><div><strong>Kalender ronda mingguan</strong><br><small>'+rdDt(0)+' sampai '+rdDt(6)+'</small></div><div class="rd-buttons"><button type="button" class="rd-button" data-rd-week="-1">‹ Sebelumnya</button><button type="button" class="rd-button" data-rd-reset>Minggu ini</button><button type="button" class="rd-button" data-rd-week="1">Berikutnya ›</button></div></div>'+
- '<div class="rd-week">'+rdNames.map(function(d,i){var date=rdDt(i),present=rd.presence.filter(function(x){return x.tanggal===date}).length,num=rdGroup(i+1).length;return '<div class="rd-day'+(date===today?' now':'')+'"><label>'+d.slice(0,3)+'</label><b>'+date.slice(-2)+'</b><small>'+present+'/'+num+' hadir</small></div>'}).join('')+'</div>'+
- '<div class="rd-stats"><div class="rd-stat"><small>Jadwal piket</small><strong>'+assigned+'</strong></div><div class="rd-stat"><small>Absensi tercatat</small><strong>'+count+'</strong></div><div class="rd-stat"><small>Progres kehadiran</small><strong>'+(assigned?Math.round(count/assigned*100):0)+'%</strong></div></div>';
- if(rd.error)h+='<div class="rd-warn" role="alert">'+esc(rd.error)+'</div>';
- if(!REMOTE)h+='<div class="rd-warn">Mode lokal tidak mendukung pencatatan absensi aman. Buka melalui situs HTTPS yang terhubung Supabase.</div>';
- h+='<div class="rd-grid"><section class="rd-card"><h2>Daftar petugas piket</h2><p class="rd-secondary">Petugas dan status kehadiran untuk hari yang dipilih.</p><label class="rd-lbl" for="rd-day">Pilih hari ronda</label><select id="rd-day">'+rdNames.map(function(d,i){return '<option value="'+(i+1)+'"'+(rd.day===i+1?' selected':'')+'>'+d+'</option>'}).join('')+'</select><div class="rd-list">';
- var members=rdGroup(rd.day),date=rdDt(rd.day-1);
- h+=members.length?members.map(function(x){var nm=rdWho(x.warga_idx),r=rdAtt(date,x.warga_idx),abbr=nm.replace(/^Bp\.\s*|^Bu\s*/,'').slice(0,2).toUpperCase();return '<div class="rd-entry"><span class="rd-avatar">'+esc(abbr)+'</span><span class="rd-name">'+esc(nm)+'</span><span class="rd-status'+(r?' ok':'')+'">'+(r?'✓ '+rdClock(r.created_at):'Belum hadir')+'</span>'+(admin?'<button class="rd-button danger" type="button" data-rd-del="'+x.id+'" aria-label="Hapus '+esc(nm)+'">Hapus</button>':'')+'</div>'}).join(''):'<div class="rd-empty">Belum ada petugas pada hari '+rdNames[rd.day-1]+'.</div>';
+ var admin=ROLE==='admin',mine=ROLE==='warga'&&WID>=0,today=rIso(rNow()),current=rDay(),total=RDAY.reduce(function(x,v,i){return x+rRoster(i+1).length},0),got=ronda.presence.length;
+ var h=ph('Jadwal dan absensi ronda warga')+'<div class="ronda"><section class="ronda-hero"><b>● SISTEM KEAMANAN LINGKUNGAN</b><p>Pantau jadwal piket, catat kehadiran, dan kelola kegiatan ronda Perum Griya Mulya.</p></section>'+
+ '<div class="ronda-top"><div><strong>Kalender ronda mingguan</strong><p class="ronda-note" style="margin:0">'+rDate(0)+' sampai '+rDate(6)+'</p></div><div class="ronda-actions"><button type="button" class="ronda-btn" data-r-week="-1">‹ Sebelumnya</button><button type="button" class="ronda-btn" data-r-today>Minggu ini</button><button type="button" class="ronda-btn" data-r-week="1">Berikutnya ›</button></div></div>'+
+ '<div class="ronda-week">'+RDAY.map(function(n,i){var date=rDate(i),g=rRoster(i+1).length,a=ronda.presence.filter(function(x){return x.tanggal===date}).length;return '<div class="ronda-day'+(date===today?' current':'')+'"><span>'+n.slice(0,3)+'</span><b>'+date.slice(-2)+'</b><small>'+a+'/'+g+' hadir</small></div>'}).join('')+'</div>'+
+ '<div class="ronda-stats"><div class="ronda-stat"><small>Jadwal piket</small><strong>'+total+'</strong></div><div class="ronda-stat"><small>Absensi tercatat</small><strong>'+got+'</strong></div><div class="ronda-stat"><small>Progres kehadiran</small><strong>'+(total?Math.round(got/total*100):0)+'%</strong></div></div>';
+ if(ronda.error)h+='<div class="ronda-warn" role="alert">'+esc(ronda.error)+'</div>';
+ if(!REMOTE)h+='<div class="ronda-warn">Gunakan website HTTPS yang terhubung Supabase untuk absensi.</div>';
+ h+='<div class="ronda-grid"><section class="ronda-panel"><h2>Daftar petugas piket</h2><p class="ronda-note">Petugas terjadwal dan status kehadiran menurut hari.</p><label class="ronda-field" for="r-day">Pilih hari ronda</label><select id="r-day">'+RDAY.map(function(n,i){return '<option value="'+(i+1)+'"'+(ronda.day===i+1?' selected':'')+'>'+n+'</option>'}).join('')+'</select><div class="ronda-rows">';
+ var members=rRoster(ronda.day),date=rDate(ronda.day-1);
+ h+=members.length?members.map(function(x){var nm=rName(x.warga_idx),rec=rPresent(date,x.warga_idx),init=nm.replace(/^Bp\.\s*|^Bu\s*/,'').slice(0,2).toUpperCase();return '<div class="ronda-row"><span class="ronda-avatar" aria-hidden="true">'+esc(init)+'</span><span class="ronda-person">'+esc(nm)+'</span><span class="ronda-badge'+(rec?' ok':'')+'">'+(rec?'✓ '+rTime(rec.created_at):'Belum hadir')+'</span>'+(admin?'<div class="ronda-actions" style="margin:0"><button type="button" class="ronda-btn danger" data-r-del-schedule="'+x.id+'" aria-label="Hapus jadwal '+esc(nm)+'">Hapus jadwal</button>'+(rec?'<button type="button" class="ronda-btn danger" data-r-del-att="'+x.warga_idx+'" data-r-date="'+date+'" aria-label="Hapus absensi '+esc(nm)+'">Hapus absensi</button>':'')+'</div>':'')+'</div>'}).join(''):'<div class="ronda-note" style="padding:24px;text-align:center">Belum ada petugas pada '+RDAY[ronda.day-1]+'.</div>';
  h+='</div>';
- if(admin)h+='<div class="rd-flex"><select id="rd-citizen" aria-label="Pilih warga">'+IW.map(function(w,i){return '<option value="'+i+'">'+esc(w[0])+'</option>'}).join('')+'</select><button class="rd-button pri" type="button" data-rd-add>+ Tambah petugas</button></div><p class="rd-secondary">Jadwal berulang setiap minggu dan dapat memuat lebih dari satu petugas per hari.</p>';
- h+='</section><section class="rd-card"><h2>Absensi fingerprint</h2><p class="rd-secondary">Verifikasi kehadiran dengan fitur keamanan perangkat.</p>';
- if(admin)h+='<div class="rd-identity">Panel Pengurus</div><p class="rd-secondary">Admin dapat mengatur jadwal petugas. Riwayat hadir tercatat di kalender dan daftar piket.</p>';
- else if(!mine)h+='<div class="rd-warn">Akun belum terhubung dengan profil warga.</div>';
- else{
-  var scheduled=rdGroup(day).some(function(x){return x.warga_idx===WID}),present=rdAtt(today,WID),ready=scheduled&&!present&&rd.day===day&&rd.week===0;
-  h+='<div class="rd-identity">'+esc(rdWho(WID))+'</div><p class="rd-secondary">'+(present?'Anda telah hadir '+rdClock(present.created_at):scheduled?'Anda termasuk petugas ronda hari ini.':'Anda tidak terjadwal hari ini.')+'</p><p class="rd-secondary">Passkey dapat menggunakan sidik jari, pengenalan wajah, atau PIN perangkat.</p><div class="rd-flex"><button type="button" class="rd-button" data-rd-enroll'+(!REMOTE?' disabled':'')+'>Daftarkan passkey</button><button type="button" class="rd-button pri" data-rd-attend'+(!REMOTE||!ready?' disabled':'')+'>◉ Absen sekarang</button></div>';
- }
- return h+'<div class="rd-msg" id="rd-msg" role="status" aria-live="polite"></div></section></div></div>';
+ if(admin)h+='<div class="ronda-actions"><select id="r-citizen" aria-label="Pilih warga untuk ditugaskan">'+IW.map(function(x,i){return '<option value="'+i+'">'+esc(x[0])+'</option>'}).join('')+'</select><button type="button" class="ronda-btn primary" data-r-add>+ Tambah petugas</button></div><p class="ronda-note">Jadwal berulang mingguan. Menghapus absensi hanya menghapus kehadiran pada tanggal terkait, bukan jadwal ronda.</p>';
+ h+='</section><section class="ronda-panel"><h2>Absensi fingerprint</h2><p class="ronda-note">Verifikasi kehadiran melalui perangkat warga.</p>';
+ if(admin)h+='<div class="ronda-personal">Panel pengurus</div><p class="ronda-note">Gunakan tombol “Hapus absensi” pada warga yang sudah hadir untuk membatalkan catatan kehadirannya.</p>';
+ else if(!mine)h+='<div class="ronda-warn">Akun belum terhubung dengan data warga.</div>';
+ else {var scheduled=rRoster(current).some(function(x){return x.warga_idx===WID}),already=rPresent(today,WID),ready=scheduled&&!already&&ronda.day===current&&ronda.week===0;
+ h+='<div class="ronda-personal">'+esc(rName(WID))+'</div><p class="ronda-note">'+(already?'Sudah tercatat hadir '+rTime(already.created_at):scheduled?'Anda terjadwal ronda hari ini.':'Anda belum masuk jadwal hari ini.')+'</p><p class="ronda-note">Perangkat dapat meminta sidik jari, wajah, atau PIN untuk passkey.</p><div class="ronda-actions"><button type="button" class="ronda-btn" data-r-enroll'+(!REMOTE?' disabled':'')+'>Daftarkan passkey</button><button type="button" class="ronda-btn primary" data-r-attend'+(!REMOTE||!ready?' disabled':'')+'>◉ Absen sekarang</button></div>'}
+ return h+'<div class="ronda-result" id="r-result" role="status" aria-live="polite"></div></section></div></div>';
 }
-function rdFetch(){if(!REMOTE||!sb||!ROLE)return Promise.resolve();rd.fetching=true;return Promise.all([sb.from('ronda_jadwal').select('id,hari,warga_idx').order('hari'),sb.from('ronda_absensi').select('tanggal,warga_idx,created_at').gte('tanggal',rdDt(0)).lte('tanggal',rdDt(6))]).then(function(r){if(r[0].error)throw r[0].error;if(r[1].error)throw r[1].error;rd.roster=r[0].data||[];rd.presence=r[1].data||[];rd.error='';rd.loaded=true}).catch(function(err){rd.error='Data ronda tidak dapat dibaca: '+(err.message||err);rd.loaded=true}).finally(function(){rd.fetching=false;if(tab==='ronda'&&ROLE)rdOrigRender()})}
-var rdOrigRender=render;
-render=function(){rdOrigRender();if(tab==='ronda'&&ROLE&&!rd.loaded&&!rd.fetching){rd.day=rdDow();rdFetch()}};
-function rdSay(s){var el=document.getElementById('rd-msg');if(el)el.textContent=s}
-document.addEventListener('change',function(e){if(e.target.id==='rd-day'){rd.day=Number(e.target.value);render()}});
+function rFetch(){if(!REMOTE||!sb||!ROLE)return Promise.resolve();ronda.fetching=true;return Promise.all([sb.from('ronda_jadwal').select('id,hari,warga_idx').order('hari'),sb.from('ronda_absensi').select('tanggal,warga_idx,created_at').gte('tanggal',rDate(0)).lte('tanggal',rDate(6))]).then(function(r){if(r[0].error)throw r[0].error;if(r[1].error)throw r[1].error;ronda.roster=r[0].data||[];ronda.presence=r[1].data||[];ronda.error='';ronda.loaded=true}).catch(function(err){ronda.error='Gagal membaca data ronda: '+(err.message||err);ronda.loaded=true}).finally(function(){ronda.fetching=false;if(tab==='ronda'&&ROLE)rOldRender()})}
+var rOldRender=render;
+render=function(){rOldRender();if(tab==='ronda'&&ROLE&&!ronda.loaded&&!ronda.fetching){ronda.day=rDay();rFetch()}};
+function rMsg(x){var e=document.getElementById('r-result');if(e)e.textContent=x}
+document.addEventListener('change',function(e){if(e.target.id==='r-day'){ronda.day=Number(e.target.value);render()}});
 document.addEventListener('click',async function(e){
- var b=e.target.closest('[data-rd-week],[data-rd-reset],[data-rd-enroll],[data-rd-attend],[data-rd-add],[data-rd-del]');if(!b||rd.busy)return;
- if(b.hasAttribute('data-rd-week')){rd.week=Math.max(-52,Math.min(52,rd.week+Number(b.dataset.rdWeek)));rd.loaded=false;rdFetch();rdOrigRender();return}
- if(b.hasAttribute('data-rd-reset')){rd.week=0;rd.day=rdDow();rd.loaded=false;rdFetch();rdOrigRender();return}
+ var b=e.target.closest('[data-r-week],[data-r-today],[data-r-enroll],[data-r-attend],[data-r-add],[data-r-del-schedule],[data-r-del-att]');if(!b||ronda.busy)return;
+ if(b.hasAttribute('data-r-week')){ronda.week=Math.max(-52,Math.min(52,ronda.week+Number(b.dataset.rWeek)));ronda.loaded=false;rFetch();rOldRender();return}
+ if(b.hasAttribute('data-r-today')){ronda.week=0;ronda.day=rDay();ronda.loaded=false;rFetch();rOldRender();return}
  if(!REMOTE||!sb)return;
- if(b.hasAttribute('data-rd-enroll')){if(ROLE!=='warga'||WID<0)return;rdSay('Membuka verifikasi perangkat...');try{var q=await sb.auth.registerPasskey();if(q.error)throw q.error;rdSay('Passkey berhasil didaftarkan.')}catch(err){rdSay('Pendaftaran gagal: '+(err.message||err))}return}
- if(b.hasAttribute('data-rd-attend')){
-  if(ROLE!=='warga'||WID<0||rd.day!==rdDow()||rd.week!==0||!rdGroup(rdDow()).some(function(x){return x.warga_idx===WID})||rdAtt(rdIso(rdNow()),WID))return;
-  rd.busy=true;rdSay('Meminta verifikasi perangkat...');try{var user=await sb.auth.getUser();if(user.error||!user.data.user)throw Error('Silakan login ulang.');var v=await sb.auth.signInWithPasskey();if(v.error)throw v.error;if(!v.data.user||v.data.user.id!==user.data.user.id)throw Error('Passkey tidak sesuai akun.');var r=await sb.from('ronda_absensi').insert({warga_idx:WID});if(r.error)throw r.error;rd.loaded=false;await rdFetch();rdSay('Absensi berhasil.')}catch(err){rdSay('Absensi gagal: '+(err.message||err))}finally{rd.busy=false}return;
- }
+ if(b.hasAttribute('data-r-enroll')){if(ROLE!=='warga'||WID<0)return;rMsg('Meminta verifikasi perangkat...');try{var p=await sb.auth.registerPasskey();if(p.error)throw p.error;rMsg('Passkey berhasil didaftarkan.')}catch(err){rMsg('Gagal mendaftar: '+(err.message||err))}return}
+ if(b.hasAttribute('data-r-attend')){if(ROLE!=='warga'||WID<0||ronda.week!==0||ronda.day!==rDay()||!rRoster(rDay()).some(function(x){return x.warga_idx===WID})||rPresent(rIso(rNow()),WID))return;ronda.busy=true;rMsg('Memverifikasi perangkat...');try{var u=await sb.auth.getUser();if(u.error||!u.data.user)throw Error('Sesi akun tidak valid');var v=await sb.auth.signInWithPasskey();if(v.error)throw v.error;if(!v.data.user||v.data.user.id!==u.data.user.id)throw Error('Passkey berbeda dengan akun warga');var q=await sb.from('ronda_absensi').insert({warga_idx:WID});if(q.error)throw q.error;ronda.loaded=false;await rFetch();rMsg('Absensi berhasil disimpan.')}catch(err){rMsg('Gagal absen: '+(err.message||err))}finally{ronda.busy=false}return}
  if(ROLE!=='admin')return;
- if(b.hasAttribute('data-rd-add')){var sel=document.getElementById('rd-citizen'),i=sel?Number(sel.value):-1;if(!Number.isInteger(i)||i<0||i>=IW.length)return;rd.busy=true;try{var ires=await sb.from('ronda_jadwal').insert({hari:rd.day,warga_idx:i});if(ires.error)throw ires.error;await rdFetch()}catch(err){rd.error='Gagal menambah petugas: '+(err.message||err);rdOrigRender()}finally{rd.busy=false}return}
- if(b.hasAttribute('data-rd-del')){if(!confirm('Hapus petugas dari jadwal mingguannya?'))return;rd.busy=true;try{var dres=await sb.from('ronda_jadwal').delete().eq('id',Number(b.dataset.rdDel));if(dres.error)throw dres.error;await rdFetch()}catch(err){rd.error='Gagal menghapus petugas: '+(err.message||err);rdOrigRender()}finally{rd.busy=false}}
+ if(b.hasAttribute('data-r-add')){var s=document.getElementById('r-citizen'),i=s?Number(s.value):-1;if(!Number.isInteger(i)||i<0||i>=IW.length)return;ronda.busy=true;try{var a=await sb.from('ronda_jadwal').insert({hari:ronda.day,warga_idx:i});if(a.error)throw a.error;await rFetch()}catch(err){ronda.error='Gagal menambah petugas: '+(err.message||err);rOldRender()}finally{ronda.busy=false}return}
+ if(b.hasAttribute('data-r-del-schedule')){if(!confirm('Hapus petugas dari jadwal mingguannya?'))return;ronda.busy=true;try{var d=await sb.from('ronda_jadwal').delete().eq('id',Number(b.dataset.rDelSchedule));if(d.error)throw d.error;await rFetch()}catch(err){ronda.error='Gagal menghapus jadwal: '+(err.message||err);rOldRender()}finally{ronda.busy=false}return}
+ if(b.hasAttribute('data-r-del-att')){
+  var idx=Number(b.dataset.rDelAtt),date=b.dataset.rDate;
+  if(!Number.isInteger(idx)||idx<0||idx>=IW.length||!/^\d{4}-\d{2}-\d{2}$/.test(date)||!rPresent(date,idx))return;
+  if(!confirm('Hapus absensi '+rName(idx)+' pada '+date+'?\nJadwal ronda tidak akan dihapus.'))return;
+  ronda.busy=true;try{var q=await sb.from('ronda_absensi').delete().eq('tanggal',date).eq('warga_idx',idx).select('id');if(q.error)throw q.error;if(!q.data||!q.data.length)throw Error('Tidak ada catatan yang bisa dihapus. Periksa kebijakan RLS.');ronda.loaded=false;await rFetch();rMsg('Absensi '+rName(idx)+' berhasil dihapus.')}catch(err){ronda.error='Gagal menghapus absensi: '+(err.message||err);rOldRender()}finally{ronda.busy=false}
+ }
 });
 </script>
 </body>
